@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FashiBits Frontend
 
 A starter folder structure for a clothing e-commerce frontend built with plain HTML, CSS and JavaScript.
@@ -14,3 +15,7 @@ No React, Vite, npm or build step is required.
 - Product data is currently sample data in `js/products.js`.
 - LocalStorage can support a demo cart and wishlist.
 - Real accounts, orders, inventory and payment processing require a backend.
+=======
+# FashiBits-E-Commerce
+E-Commerce Website
+>>>>>>> 95fb37a266f66e129275752548c19beb2a0bc7f8
