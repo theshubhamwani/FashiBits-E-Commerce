@@ -1,0 +1,1 @@
+// Add wishlist interactions here.
